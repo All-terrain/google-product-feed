@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T01:26:30.551Z",
-  "products": 25126,
-  "items": 25126,
+  "generated_at": "2026-12-08T06:31:59.287Z",
+  "products": 25107,
+  "items": 25107,
   "by_type": {
-    "タイヤ": 13215,
-    "ホイール": 11911
+    "タイヤ": 13198,
+    "ホイール": 11909
   },
-  "in_stock": 25126,
+  "in_stock": 25107,
   "out_of_stock": 0,
-  "with_gtin": 10498,
-  "multipack": 5240,
+  "with_gtin": 10486,
+  "multipack": 5234,
   "warning_count": 0,
   "warnings": [],
   "skipped_count": 0,
