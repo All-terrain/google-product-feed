@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:47:20.930Z",
+  "generated_at": "2026-12-16T08:59:38.103Z",
   "products": 25083,
   "items": 25083,
   "by_type": {
@@ -8,8 +8,8 @@
   },
   "in_stock": 25083,
   "out_of_stock": 0,
-  "with_gtin": 10464,
-  "multipack": 5223,
+  "with_gtin": 10466,
+  "multipack": 5224,
   "warning_count": 0,
   "warnings": [],
   "skipped_count": 0,
